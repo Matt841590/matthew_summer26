@@ -23,7 +23,7 @@
 https://github.com/user-attachments/assets/24357b84-f305-480d-9f33-39252bfb0626
 
 
-This project relies on three excellent pieces of software:
+This project relies on four excellent pieces of software:
 - Nav2: Nav2 is the SOTA autonomous navigation package for Ros2. It allows a robot, when properly localized, to navigate from point A to point B in an efficient and direct manner. 
 
 - Slam_toolbox: Slam_toolbox is the SOTA industry-standard "Simultaneous Localization And Mapping" package for Ros2. In this project it provides vital information to the robot, both creating the map itself, and determining where the robot is in the map at any given time
