@@ -1,4 +1,4 @@
-## Basic Mapping
+## Guided Map Creation
 
 <img width="2880" height="2160" alt="image" src="https://github.com/user-attachments/assets/4898fbc1-966c-4fa2-82e7-cc47618a3d95" />
 
