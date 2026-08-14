@@ -1,4 +1,4 @@
-## Autonomous Mapping + Exploration
+## Autonomous Map Creation
 
 <img width="2880" height="2160" alt="image" src="https://github.com/user-attachments/assets/6323ed85-ec24-4c2e-a3c0-d11decef66a5" />
 
