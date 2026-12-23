@@ -18,7 +18,9 @@
  
 <img width="1119" height="912" alt="image" src="https://github.com/user-attachments/assets/9b22c38f-5f5b-4ffd-bbd4-0f7361601d7f" />
 
-https://github.com/user-attachments/assets/8910f74d-8a3d-404c-8a24-de19ec1fc713
+https://github.com/user-attachments/assets/e4e37233-2c4c-4d6c-a297-f75808ad15b8
+
+
 
 ## Project vision
 - The end goal of this project is to have the robot track and follow movement in its immediate environment
